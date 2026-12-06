@@ -7609,3 +7609,39 @@ Copied: IMG_4085.JPG
 Copied: IMG_9171.JPG
 index.html generated at: D:\FamilyPhotoViewer\index.html
 Pushed latest photos and index.html to GitHub!
+warning: in the working copy of 'logs/family_photo_viewer_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main 4977d10] Update FamilyPhotoViewer 2026-12-04
+ 12 files changed, 32 insertions(+), 8 deletions(-)
+ create mode 100644 photos/DCP_0189.jpg
+ create mode 100644 photos/IMG_0909.jpg
+ delete mode 100644 photos/IMG_2776.jpg
+ delete mode 100644 photos/IMG_3734.jpg
+ delete mode 100644 photos/IMG_4085.jpg
+ create mode 100644 photos/IMG_4096.jpg
+ delete mode 100644 photos/IMG_4480.jpg
+ create mode 100644 photos/IMG_4564.jpg
+ create mode 100644 photos/IMG_4568.jpg
+ delete mode 100644 photos/IMG_9171.jpg
+To https://github.com/SAK70Games/FamilyPhotoViewer.git
+   3c0533b..4977d10  main -> main
+Found 311 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_0909.JPG
+Copied: IMG_4568.JPG
+Copied: IMG_4096.JPG
+Copied: IMG_4564.JPG
+Copied: DCP_0189.JPG
+index.html generated at: D:\FamilyPhotoViewer\index.html
+Pushed latest photos and index.html to GitHub!
+Found 252 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_7002.JPG
+Copied: IMG_4096.JPG
+Traceback (most recent call last):
+  File "D:\FamilyPhotoViewer\scripts\family_photo_viewer.py", line 96, in <module>
+    print(f"Converted HEIC \u2192 JPG: {photo.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\scott\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
