@@ -7813,3 +7813,27 @@ Copied: 317.JPG
 Copied: IMG_0921.JPG
 index.html generated at: D:\FamilyPhotoViewer\index.html
 Pushed latest photos and index.html to GitHub!
+warning: in the working copy of 'logs/family_photo_viewer_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main f247572] Update FamilyPhotoViewer 2026-12-14
+ 12 files changed, 33 insertions(+), 9 deletions(-)
+ delete mode 100644 photos/317.jpg
+ create mode 100644 photos/DCP_0252.jpg
+ create mode 100644 photos/IMG_0442.jpg
+ delete mode 100644 photos/IMG_0921.jpg
+ create mode 100644 photos/IMG_4675.jpg
+ delete mode 100644 photos/IMG_6599.jpg
+ delete mode 100644 photos/IMG_9220.jpg
+ create mode 100644 photos/IMG_9225.jpg
+ delete mode 100644 photos/IMG_9238.jpg
+ create mode 100644 photos/IMG_E2897.jpg
+To https://github.com/SAK70Games/FamilyPhotoViewer.git
+   73686fc..f247572  main -> main
+Found 230 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_4675.JPG
+Copied: IMG_E2897.JPG
+Copied: IMG_9225.JPG
+Copied: IMG_0442.JPG
+Copied: DCP_0252.JPG
+index.html generated at: D:\FamilyPhotoViewer\index.html
+Pushed latest photos and index.html to GitHub!
