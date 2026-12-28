@@ -8097,3 +8097,27 @@ Traceback (most recent call last):
     return codecs.charmap_encode(input,self.errors,encoding_table)[0]
            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
+warning: in the working copy of 'logs/family_photo_viewer_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main f0ee8ef] Update FamilyPhotoViewer 2026-12-27
+ 12 files changed, 79 insertions(+), 9 deletions(-)
+ create mode 100644 photos/2022-12-25 19.04.35.jpg
+ delete mode 100644 photos/IMG_0520.jpg
+ create mode 100644 photos/IMG_0648.jpg
+ delete mode 100644 photos/IMG_0777.jpg
+ delete mode 100644 photos/IMG_1777.jpg
+ delete mode 100644 photos/IMG_2482.jpg
+ create mode 100644 photos/IMG_4755.jpg
+ create mode 100644 photos/IMG_6735.jpg
+ create mode 100644 photos/IMG_9082.jpg
+ delete mode 100644 photos/IMG_9477.jpg
+To https://github.com/SAK70Games/FamilyPhotoViewer.git
+   b76e7da..f0ee8ef  main -> main
+Found 354 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_9082.JPG
+Copied: IMG_0648.JPG
+Copied: IMG_4755.JPG
+Copied: 2022-12-25 19.04.35.jpg
+Copied: IMG_6735.JPG
+index.html generated at: D:\FamilyPhotoViewer\index.html
+Pushed latest photos and index.html to GitHub!
