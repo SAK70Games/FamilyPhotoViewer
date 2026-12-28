@@ -8027,3 +8027,73 @@ Copied: IMG_9660.JPG
 Copied: IMG_6668.JPG
 index.html generated at: D:\FamilyPhotoViewer\index.html
 Pushed latest photos and index.html to GitHub!
+warning: in the working copy of 'logs/family_photo_viewer_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main b76e7da] Update FamilyPhotoViewer 2026-12-23
+ 12 files changed, 32 insertions(+), 10 deletions(-)
+ create mode 100644 photos/IMG_0520.jpg
+ create mode 100644 photos/IMG_0777.jpg
+ create mode 100644 photos/IMG_1777.jpg
+ create mode 100644 photos/IMG_2482.jpg
+ delete mode 100644 photos/IMG_6636.jpg
+ delete mode 100644 photos/IMG_6652.jpg
+ delete mode 100644 photos/IMG_6668.jpg
+ delete mode 100644 photos/IMG_9034.jpg
+ create mode 100644 photos/IMG_9477.jpg
+ delete mode 100644 photos/IMG_9660.jpg
+To https://github.com/SAK70Games/FamilyPhotoViewer.git
+   bc94c3b..b76e7da  main -> main
+Found 229 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_2482.JPG
+Copied: IMG_1777.JPG
+Copied: IMG_0777.JPG
+Copied: IMG_0520.JPG
+Copied: IMG_9477.JPG
+index.html generated at: D:\FamilyPhotoViewer\index.html
+Pushed latest photos and index.html to GitHub!
+Found 308 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: holiday picture 2010 001.jpg
+Copied: IMG_4708.JPG
+Traceback (most recent call last):
+  File "D:\FamilyPhotoViewer\scripts\family_photo_viewer.py", line 96, in <module>
+    print(f"Converted HEIC \u2192 JPG: {photo.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\scott\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
+Found 347 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_9118.JPG
+Copied: IMG_5326.JPG
+Traceback (most recent call last):
+  File "D:\FamilyPhotoViewer\scripts\family_photo_viewer.py", line 96, in <module>
+    print(f"Converted HEIC \u2192 JPG: {photo.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\scott\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
+Found 365 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Copied: IMG_1004.JPG
+Copied: IMG_5360.JPG
+Traceback (most recent call last):
+  File "D:\FamilyPhotoViewer\scripts\family_photo_viewer.py", line 96, in <module>
+    print(f"Converted HEIC \u2192 JPG: {photo.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\scott\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
+Found 354 candidate photos from last 7 days relative to each year.
+Selected 5 photos:
+Traceback (most recent call last):
+  File "D:\FamilyPhotoViewer\scripts\family_photo_viewer.py", line 96, in <module>
+    print(f"Converted HEIC \u2192 JPG: {photo.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\scott\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
